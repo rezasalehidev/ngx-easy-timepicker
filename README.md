@@ -14,10 +14,10 @@ One `<ngx-timepicker>` component with **3 built-in UIs** (Scroll Wheel, Interact
 ## Screenshots
 
 ### 1. Three Built-in Picker UIs (`wheel`, `dial`, `grid`)
-![Wheel, Analog Clock Dial, and Quick Slot Grid Timepickers](https://raw.githubusercontent.com/rezasalehidev/ngx-easy-timepicker/main/docs/screenshots/variants-overview.png)
+![Wheel, Analog Clock Dial, and Quick Slot Grid Timepickers](https://raw.githubusercontent.com/rezasalehidev/ngx-easy-timepicker/main/docs/screenshots/variants-overview.jpg)
 
 ### 2. Time Range, Shift Presets, Dark Mode & Custom Styles
-![Time Range, Dark Mode, Persian RTL, and Custom Styles](https://raw.githubusercontent.com/rezasalehidev/ngx-easy-timepicker/main/docs/screenshots/range-and-custom-styles.png)
+![Time Range, Dark Mode, Persian RTL, and Custom Styles](https://raw.githubusercontent.com/rezasalehidev/ngx-easy-timepicker/main/docs/screenshots/range-and-custom-styles.jpg)
 
 ---
 

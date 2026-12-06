@@ -1,6 +1,6 @@
 # Custom Styles & Theming
 
-![Time Range, Dark Mode, Persian RTL, and Custom Styles](./screenshots/range-and-custom-styles.png)
+![Time Range, Dark Mode, Persian RTL, and Custom Styles](./screenshots/range-and-custom-styles.jpg)
 
 `ngx-easy-timepicker` is built to match any brand or design system in seconds — with **no `::ng-deep`** required.
 

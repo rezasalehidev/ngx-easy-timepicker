@@ -1,6 +1,6 @@
 # Variants, Time Range & Presets
 
-![Wheel, Analog Clock Dial, and Quick Slot Grid Timepickers](./screenshots/variants-overview.png)
+![Wheel, Analog Clock Dial, and Quick Slot Grid Timepickers](./screenshots/variants-overview.jpg)
 
 ## Choosing a `variant`
 
